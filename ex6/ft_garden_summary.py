@@ -3,6 +3,7 @@
 A summarizer for garden information such as name and amount of plants
 """
 
+
 def ft_garden_summary():
     """Garden summarizer.
 

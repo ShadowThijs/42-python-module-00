@@ -3,6 +3,7 @@
 An recursive way to count up the days until harvest is needed
 """
 
+
 def recursion(days: int, current_day: int):
     """Recursion helper."""
     if (current_day == days):
@@ -10,6 +11,7 @@ def recursion(days: int, current_day: int):
     else:
         print(f"Day {current_day}")
         recursion(days, current_day + 1)
+
 
 def ft_count_harvest_recursive():
     """Count harvest recursive.

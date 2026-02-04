@@ -3,6 +3,7 @@
 An iterative way to count up the days until harvest is needed
 """
 
+
 def ft_count_harvest_iterative():
     """Count harvest iterative.
 
@@ -14,4 +15,3 @@ def ft_count_harvest_iterative():
         print(f"Day {current_day}")
         current_day += 1
     print("Harvest time!")
-

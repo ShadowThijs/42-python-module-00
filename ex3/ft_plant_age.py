@@ -3,6 +3,7 @@
 All functions for checking if a plant can be harvested based on age
 """
 
+
 def ft_plant_age():
     """Plant age checker.
 
